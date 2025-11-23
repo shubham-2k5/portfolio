@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Shubham Pandey — Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <h1>Shubham Pandey</h1>
+    <p>BCA Student • Web Developer • Poet</p>
+  </header>
+
+  <main class="container">
+    <section id="about">
+      <h2>About Me</h2>
+      <p>I am a BCA student passionate about building web projects using HTML, CSS and JavaScript. I also write Hindi poems.</p>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="card">
+        <h3>Online Food Ordering System</h3>
+        <p>Tech: HTML, CSS, JS, PHP, MySQL — A web app to order food online.</p>
+      </div>
+      <div class="card">
+        <h3>Portfolio Website</h3>
+        <p>Tech: HTML, CSS, JS — This site hosted on GitHub Pages.</p>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <p>HTML, CSS, JavaScript, PHP, MySQL, Java</p>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Email: <a href="mailto:your.email@example.com">your.email@example.com</a></p>
+      <p>GitHub: <a href="https://github.com/YOUR_USERNAME">github.com/YOUR_USERNAME</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> Shubham Pandey</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
